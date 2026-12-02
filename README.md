@@ -59,4 +59,4 @@ Rudra Sawant
 ![Linux2](linux2.png)
 
 ### System Report
-![System Report](./System%20report%203.png)
+![system Report](./system%20report%203.png)
