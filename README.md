@@ -12,13 +12,13 @@ The project covers basic Linux commands, file management, user management, syste
 
 ## Project Structure
 ```text
-Linux-Mini-Project/
-├── Documents/
-├── Scripts/
-│   └── system_report.sh
-├── Reports/
-│   └── system_report.txt
-└── README.md
+Linux-System-Administration/
+│
+├── README.md
+├── rudra.txt
+├── student.txt
+├── system_report.sh
+└── system_report.txt
 ```
 
 ## Tasks Completed
