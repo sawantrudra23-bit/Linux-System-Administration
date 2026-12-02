@@ -49,3 +49,14 @@ Learned basic Linux System Administration and automated system reporting using B
 
 ## Author
 Rudra Sawant
+
+## Project Screenshots
+
+### Linux Practical 1
+![Linux1](Linux1.png)
+
+### Linux Practical 2
+![Linux2](linux2.png)
+
+### System Report
+![System Report](system report 3.png)
